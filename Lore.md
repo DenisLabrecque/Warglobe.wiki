@@ -1,0 +1,1 @@
+The factions of Warglobe will have certain flags and names associated to them. They have their counterparts in the ancient world; their origin is left to the reader.
