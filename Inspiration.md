@@ -1,0 +1,1 @@
+A few of these projects have inspired Warglobe.
